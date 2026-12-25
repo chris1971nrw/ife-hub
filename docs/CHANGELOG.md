@@ -9,7 +9,12 @@ GitHub Releases: https://github.com/chris1971nrw/ife-hub/releases (wird hinzugef
 
 ## [v1.0.0] - 2026-12-25
 
-### Erstellt ⚠️ BETA
+### Hinzugefügt (v1.0.0):
+- ✅ **Web Speech API Bordansagen** – Automatisierte Ankündigungen in deutscher Sprache (nur in Cruise-Phase)
+- ✅ **User-Agent Rebranding** – Von 'NordlichtIFE/1.0' zu 'IFE Hub/1.0'
+- ✅ **Flight Phase Bugfix** – Korrigiertes Array-Syntax für Simulated Flight Phases
+
+### BETA
 
 #### Hinzugefügt:
 - ✅ **IFE Hub App** – Interactive Flight Entertainment System für Touchscreen-Kabinen Displays (16:9 Format)
