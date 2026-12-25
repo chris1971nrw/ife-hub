@@ -297,6 +297,51 @@
             flightPhase: 'Cruise'
         };
         
+        // === Bordansagen mit Web Speech API ===
+        const speechSynth = window.speechSynthesis;
+        let announcementQueue = [];
+        
+        function playAnnouncement(text) {
+            if (!speechSynth || APP.flightPhase !== 'Cruise') return;
+            
+            const utterance = new SpeechSynthesisUtterance(text, { 
+                lang: 'de-DE', 
+                rate: 0.8,
+                pitch: 1
+            });
+            utterance.rate = 0.9;
+            speechSynth.speak(utterance);
+            console.log('Bordansage:', text);
+        }
+        
+        function queueAnnouncement(text) {
+            announcementQueue.push(text);
+            const next = announcementQueue.shift();
+            if (next) setTimeout(() => playAnnouncement(next), 2000);
+        }
+        
+        // Bordansagen bei verschiedenen Flugphasen
+        ['Boarding', 'Pushback', 'Taxi', 'Climb', 'Cruise', 'Descent', 'Landed'].forEach(phase => {
+            if (APP.flightPhase === phase) {
+                setTimeout(() => {
+                    switch(phase) {
+                        case 'Boarding':
+                            playAnnouncement('Willkommen an Bord. Bitte nutzen Sie Ihren Sicherheitsgurt.');
+                            break;
+                        case 'Climb':
+                            playAnnouncement('Wir erreichen jetzt die Reiseflughöhe. Bitte stützen Sie sich gegen.');
+                            break;
+                        case 'Cruise':
+                            queueAnnouncement('Das Essen wird in Kürze serviert. Ihr Kellner ist auf Ihrem Weg.');
+                            break;
+                        case 'Landed':
+                            playAnnouncement('Wir haben safely landen. Bitte stellen Sie sich sicher und spannen Sie Ihren Sicherheitsgurt an.');
+                            break;
+                    }
+                }, 3000);
+            }
+        });
+        
         // === WebSocket Connection ===
         async function connectWebSocket() {
             const socket = new WebSocket('ws://localhost:8080/ws');
@@ -346,7 +391,8 @@
                     APP.longitude += 0.05 * Math.cos(APP.heading * Math.PI / 180);
                     
                     // Simulate flight progress
-                    APP.flightPhase = ['Taxi', 'Climb', 'Cruise', 'Descent', 'Landed'].Math.random();
+                    const phases = ['Taxi', 'Climb', 'Cruise', 'Descent', 'Landed'];
+                    APP.flightPhase = phases[Math.floor(Math.random() * phases.length)];
                 }
             }, 2000);
         }

@@ -548,7 +548,7 @@ function httpGet(urlStr, redirects = 0) {
     let u;
     try { u = new URL(urlStr); } catch (e) { return reject(new Error('Ungültige URL')); }
     const mod = u.protocol === 'http:' ? http : https;
-    const req = mod.get(u, { headers: { 'User-Agent': 'NordlichtIFE/1.0', Accept: 'application/json,application/json+fpl,text/plain,*/*' }, timeout: 20000 }, res => {
+    const req = mod.get(u, { headers: { 'User-Agent': 'IFE Hub/1.0', Accept: 'application/json,application/json+fpl,text/plain,*/*' }, timeout: 20000 }, res => {
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
         res.resume();
         const next = new URL(res.headers.location, u).toString();
