@@ -1,9 +1,8 @@
 # ========================================================================
-# IFE HUB – Nur Root-Dateien ignorieren, app/ ist Code!
+# IFE HUB – Nur Root ignorieren!
 # ========================================================================
 
-# Ignoriere ALLES im Root (außer app/)
 /*
-!.git/
+!.git/**
 !.github/**
 !app/**
