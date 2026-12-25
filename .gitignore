@@ -1,34 +1,14 @@
 # ========================================================================
-# IFE HUB – GIT STRUKTUR (NUR app/ UND .github/ WIRD GIT-TRACKED!)
+# IFE HUB – GIT STRUKTUR (NUR app/ WIRD GIT-TRACKED!)
 # ========================================================================
 # 
 # WAS WIRD GIT-TRACKED:
-#   - app/                    ALLES in diesem Ordner (Code + Docs + Scripts)
-#   - .github/workflows/*     CI/CD Pipelines
+#   - app/**                 ALLES in diesem Ordner (Code + Docs + Scripts)
 #
 # WAS WIRD NICHT GIT-TRACKED (Root = Arbeitsverzeichnis):
-#   - config.json             Lokale Flugkonfiguration  
-#   - *.sh, *.bat             Startskripte (in app/scripts/app-start/)
-#   - git-init-push.sh        Git-Setup für Init  
-#   - init-git.sh             Git Setup Skript
-#   - create*.sh              Build-Skripte
-#   - release*.sh             Release Skripte
-#   - rename-nordlicht.sh     Umwandlungs-Patches
-#   - .rename-patches.patch   Patch-Datei
-#   - git-init-push.sh        Git Init Skript
-#   - .gitignore              Dieser Ordner selbst!
-#   - nordlicht-*.tar.gz      Release-Archive
-#   - nordlicht-*.zip         Release-ZIPs
-#   - create-local-zip.py     Build-Skript
-#   - *.pdf                   Große PDFs
-#   - coverage/               Test Coverage  
-#   - temp/                  Temp-Ordner
-#   - backups/               Backup-Snapshots
-#   - node_modules/          Dependencies
+#   - ALLES im Root außer app/ und .git/
 #
 
-# ALLES im Root (außer app/, .github/, .git/)
 /*
+!.git/
 !app/**
-!.github/**
-!.git/**
