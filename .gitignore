@@ -1,14 +1,9 @@
 # ========================================================================
-# IFE HUB – GIT STRUKTUR (NUR app/ WIRD GIT-TRACKED!)
+# IFE HUB – Nur Root-Dateien ignorieren, app/ ist Code!
 # ========================================================================
-# 
-# WAS WIRD GIT-TRACKED:
-#   - app/**                 ALLES in diesem Ordner (Code + Docs + Scripts)
-#
-# WAS WIRD NICHT GIT-TRACKED (Root = Arbeitsverzeichnis):
-#   - ALLES im Root außer app/ und .git/
-#
 
+# Ignoriere ALLES im Root (außer app/)
 /*
 !.git/
+!.github/**
 !app/**
