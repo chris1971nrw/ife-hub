@@ -1,0 +1,37 @@
+# ========================================================================
+# IFE HUB – GIT STRUKTUR
+# ========================================================================
+#
+# WAS WIRD GIT-TRACKED (Versionierung):
+#   - app/                     Frontend + Backend Code
+#   - .github/workflows/       CI-CD Pipelines
+#   - docs/                    Dokumentation (CHANGELOG, API-Specs)
+#   - bridge/                  MSFS Bridge Python
+#
+# WAS WIRD NICHT GIT-TRACKED (lokale Konfiguration):
+#   - config.json              Lokale Flugkonfiguration
+#   - *.sh, *.bat              Startskripte
+#   - init*.sh, create*.sh     Setup-Skripte
+#   - git-init-push.sh         Git-Setup für Init
+#   - .rename-patches.patch    Umwandlungs-Patches
+#   - nordlicht-*.tar.gz       Release-Archive
+#   - nordlicht-*.zip          Release-ZIPs
+#   - create-local-zip.py      Build-Skript
+#   - git-init-push.sh         Git Init Skript
+#   - init-git.sh              Git Setup Skript
+#   - *.pdf                    Große PDFs
+#   - coverage/                Test Coverage
+#   - temp/                    Temp-Ordner
+#   - backups/                 Backup-Snapshots
+#
+# ROOT-KODERDATEIEN (nicht versionieren):
+server.js
+config.json
+start.sh
+start.bat
+release*.sh
+git-init-push.sh
+init-git.sh
+create-local-zip.py
+.nordlicht-patches/
+
