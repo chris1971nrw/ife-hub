@@ -1,29 +1,39 @@
-# Build/Cache
+# Node modules
+node_modules/
+
+# Next.js Build (falls verwendet)
+*.next
+
+# Backup Ordner (nicht committen)
+backups/*
+
+# Git System Dateien
+.git/
+
+# macOS / Windows System files
 .DS_Store
 Thumbs.db
-*.pem
 
-# System-Dateien (OpenClaw – nicht für Git)
-AGENTS.md              # OpenClaw Team-Verfassung, kein Projektcode
-ANNOUNCEMENTS.md       # System-Ankündigungen  
-VOICENOTES.md          # System-Ansagetexte
+# VS Code Settings
+.vscode/
 
-# Node.js (keine npm-Abhängigkeiten, aber für Tool-Support)
-node_modules/
-.cache/
+# Environment Variables
+.env
+.env.local
 
-# ZIP-Staging-Ordner nach Updates
-.staging-*
-backups/*.zip
-
-# Local IDE/state files
-.idea/
-.vscode/settings.json
-.npmrc
-
-# Backup der alten app/ (optional, aber groß)
-backups/app/*
-
-# Logs (optional – für Debugging behalten)
+# Log Files
 *.log
-logs/*.log
+
+# Large PDFs - too big for Git
+GSX_manual_MSFS.pdf
+
+# Test Coverage
+coverage/
+
+# Temp Files
+temp/
+
+# OPENCLAW SYSTEM FILES (nicht in Git)
+AGENTS.md
+ANNOUNCEMENTS.md
+VOICENOTES.md
