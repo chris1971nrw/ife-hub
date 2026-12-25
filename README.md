@@ -87,7 +87,7 @@ Alle Detaildokumentation liegt in [./docs](./docs):
 - Modification ohne Genehmigung
 - Kommerzielle Nutzung ohne Lizenzvereinbarung
 
-**Für kommerzielle Nutzung kontaktieren:** `ife-hub@nordlicht.dev`
+**Für kommerzielle Nutzung kontaktieren:** `ife-hub-support@example.dev`
 
 ---
 

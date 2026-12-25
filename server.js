@@ -1,6 +1,6 @@
 'use strict';
 /*
- * Nordlicht IFE – lokaler Server (HTTP + WebSocket, keine npm-Abhängigkeiten)
+ * IFE Hub – lokaler Server (HTTP + WebSocket, keine npm-Abhängigkeiten)
  * Start: node server.js  ->  http://localhost:8080
  */
 const http = require('http');
@@ -623,7 +623,7 @@ const server = http.createServer(async (req, res) => {
       if (userid && !/^\d{1,12}$/.test(userid)) return sendJson(res, 400, { ok: false, error: 'Ungültige SimBrief-Pilot-ID (nur Ziffern)' });
       if (username && !/^[A-Za-z0-9_.@-]{1,64}$/.test(username)) return sendJson(res, 400, { ok: false, error: 'Ungültiger SimBrief-Benutzername' });
       if (!userid && !username) return sendJson(res, 400, { ok: false, error: 'Bitte SimBrief-Benutzername oder Pilot-ID angeben' });
-      const query = (userid ? 'userid=' + encodeURIComponent(userid) : 'username=' + encodeURIComponent(username)) + '&json=1&client=NordlichtIFE';
+      const query = (userid ? 'userid=' + encodeURIComponent(userid) : 'username=' + encodeURIComponent(username)) + '&json=1&client=IFEHubAPI';
       try {
         const raw = await httpGet('https://www.simbrief.com/api/xml.fetcher.php?' + query);
         const text = raw.toString('utf8').trim();
@@ -686,7 +686,7 @@ server.on('error', err => {
   }
 });
 server.listen(PORT, HOST, () => {
-  log(`Nordlicht IFE ${serverVersion} läuft auf http://localhost:${PORT} (Bind: ${HOST})`);
+  log(`IFE Hub ${serverVersion} läuft auf http://localhost:${PORT} (Bind: ${HOST})`);
   log('Update-Funktion in der Pilotenhilfe unter Einstellungen -> Update.');
   startGsxClient();
 });

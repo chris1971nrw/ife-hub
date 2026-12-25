@@ -146,7 +146,7 @@ Bei allen Contributions:
 
 ## 🔒 Security Issues
 
-**Sicherheits-Fehlmelder bitte per Email:** `ife-hub@nordlicht.dev`  
+**Sicherheits-Fehlmelder bitte per Email:** `ife-hub-support@example.dev`  
 **Nicht öffentlich im GitHub Issue offenbaren!**
 
 ---

@@ -95,7 +95,7 @@ Da die App Read-Only Public ist:
 ## 📞 Kontakt & Feedback:
 
 - **GitHub Issues:** https://github.com/chris1971nrw/ife-hub/issues
-- **Email (kommerzielle Anfragen):** `ife-hub@nordlicht.dev`
+- **Email (kommerzielle Anfragen):** `ife-hub-support@example.dev`
 - **Community Discord:** (wird hinzugefügt)
 
 ---

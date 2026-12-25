@@ -72,7 +72,7 @@ permissions and limitations under the License.
 ## ⚠️ Commercial Use Notice
 
 Für kommerzielle Nutzung (Produktionssysteme) kontaktieren:
-- Email: ife-hub@nordlicht.dev (oder dein Kontakt)
+- Email: ife-hub-support@example.dev (oder dein Kontakt)
 - Preis: On-Demand-Lizenzierung verfügbar
 
 ---

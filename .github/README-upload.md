@@ -94,7 +94,7 @@ Für Fehlerberichtshilfe: `.github/bug-report.yml` Template nutzen!
 - Modification ohne Genehmigung
 - Kommerzielle Nutzung ohne Lizenzvereinbarung
 
-**Für kommerzielle Nutzung kontaktieren:** `ife-hub@nordlicht.dev`
+**Für kommerzielle Nutzung kontaktieren:** `ife-hub-support@example.dev`
 
 ---
 
@@ -123,7 +123,7 @@ Der Browser öffnet `http://localhost:8080` und zeigt Fluggast-IFE mit Live Map,
 ## 🎯 Kontakt
 
 **GitHub:** https://github.com/chris1971nrw/ife-hub  
-**Email:** ife-hub@nordlicht.dev (für kommerzielle Anfragen)
+**Email:** ife-hub-support@example.dev (für kommerzielle Anfragen)
 
 ---
 
