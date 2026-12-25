@@ -1,8 +1,10 @@
 # ========================================================================
-# IFE HUB – Nur Root-Dateien ignorieren!
+# IFE HUB – Root-Dateien ignorieren (außer README und docs!)
 # ========================================================================
 
-/*
-!.git/**
-!.github/**
-!app/**
+/*                          ← Ignoriert ALLES im Root
+!.git/**                    ✓ Git Ordner bleibt  
+!.github/**                 ✓ GitHub Templates bleiben
+!README.md                  ✓ README ROOT wird tracked
+!docs/**                    ✓ DOCS ORDNER wird TRACKED!
+!app/**                     ✓ Nur app/ wird versioniert
