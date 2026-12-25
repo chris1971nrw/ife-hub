@@ -1,0 +1,24 @@
+name: "🐛 Bug Report"
+description: "Report a bug encountered while using IFE Hub"
+title: "[Bug] <Description>"
+labels: ["bug"]
+body: |
+  ## Steps to Reproduce
+  
+  1. 
+  2. 
+  3. 
+  
+  ## Expected Behavior
+  
+  ## Actual Behavior
+  
+  ## Environment
+  
+  - Browser: 
+  - OS: 
+  - Node Version:
+  
+  ## Additional Context
+  
+  
