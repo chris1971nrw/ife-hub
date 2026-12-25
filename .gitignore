@@ -1,39 +1,34 @@
-# Node modules
-node_modules/
+# ========================================================================
+# IFE HUB – GIT STRUKTUR (NUR app/ UND .github/ WIRD GIT-TRACKED!)
+# ========================================================================
+# 
+# WAS WIRD GIT-TRACKED:
+#   - app/                    ALLES in diesem Ordner (Code + Docs + Scripts)
+#   - .github/workflows/*     CI/CD Pipelines
+#
+# WAS WIRD NICHT GIT-TRACKED (Root = Arbeitsverzeichnis):
+#   - config.json             Lokale Flugkonfiguration  
+#   - *.sh, *.bat             Startskripte (in app/scripts/app-start/)
+#   - git-init-push.sh        Git-Setup für Init  
+#   - init-git.sh             Git Setup Skript
+#   - create*.sh              Build-Skripte
+#   - release*.sh             Release Skripte
+#   - rename-nordlicht.sh     Umwandlungs-Patches
+#   - .rename-patches.patch   Patch-Datei
+#   - git-init-push.sh        Git Init Skript
+#   - .gitignore              Dieser Ordner selbst!
+#   - nordlicht-*.tar.gz      Release-Archive
+#   - nordlicht-*.zip         Release-ZIPs
+#   - create-local-zip.py     Build-Skript
+#   - *.pdf                   Große PDFs
+#   - coverage/               Test Coverage  
+#   - temp/                  Temp-Ordner
+#   - backups/               Backup-Snapshots
+#   - node_modules/          Dependencies
+#
 
-# Next.js Build (falls verwendet)
-*.next
-
-# Backup Ordner (nicht committen)
-backups/*
-
-# Git System Dateien
-.git/
-
-# macOS / Windows System files
-.DS_Store
-Thumbs.db
-
-# VS Code Settings
-.vscode/
-
-# Environment Variables
-.env
-.env.local
-
-# Log Files
-*.log
-
-# Large PDFs - too big for Git
-GSX_manual_MSFS.pdf
-
-# Test Coverage
-coverage/
-
-# Temp Files
-temp/
-
-# OPENCLAW SYSTEM FILES (nicht in Git)
-AGENTS.md
-ANNOUNCEMENTS.md
-VOICENOTES.md
+# ALLES im Root (außer app/, .github/, .git/)
+/*
+!app/**
+!.github/**
+!.git/**
